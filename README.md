@@ -2,60 +2,28 @@
 SPDX-FileCopyrightText: 2026 Lusoris <lusoris@pm.me>
 SPDX-License-Identifier: EUPL-1.2
 -->
-<!-- markdownlint-disable MD013 MD033 MD041 -->
+<!-- markdownlint-disable MD013 MD033 -->
+
+# alveus
+
+alveus is a planned Rust framework for reading, decoding and filtering media.
+
+[![Release](https://img.shields.io/static/v1?label=release&message=none%20yet%20%C2%B7%20planning&style=for-the-badge&color=6e7781&labelColor=111a35)](docs/plan/milestones.md)
+[![Verification gate](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/ci.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=Verification%20gate)](https://github.com/vidiko/alveus/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](LICENSE)
+
+[Read the docs](https://vidiko.github.io/alveus/) · [Milestones](docs/plan/milestones.md) · [Documentation source](docs/)
 
 <div align="center">
 
   <img src="docs/assets/alveus-readme-banner.svg" alt="alveus: clean-room media framework in Rust" height="120" />
 
-  <!-- README-STANDARD badge block: one group, fixed order -->
-  <!-- 1 release/version -->
-  [![Release](https://img.shields.io/static/v1?label=release&message=none%20yet%20%C2%B7%20planning&style=for-the-badge&color=6e7781&labelColor=111a35)](docs/plan/milestones.md)
-  <!-- 2 CI/build -->
-  [![Verification gate](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/ci.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=Verification%20gate)](https://github.com/vidiko/alveus/actions/workflows/ci.yml)
-  [![REUSE](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/reuse.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=REUSE)](https://github.com/vidiko/alveus/actions/workflows/reuse.yml)
-  [![Docs](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/pages.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=Docs)](https://github.com/vidiko/alveus/actions/workflows/pages.yml)
-  <!-- 3 security/scorecard -->
-  [![Security policy](https://img.shields.io/badge/Security-Policy-3b82f6?style=for-the-badge&labelColor=111a35)](SECURITY.md)
-  [![CodeRabbit](https://img.shields.io/badge/Reviews-CodeRabbit-8b5cf6?style=for-the-badge&logo=coderabbit&logoColor=white&labelColor=111a35)](https://coderabbit.ai)
-  [![Copilot](https://img.shields.io/badge/Reviews-Copilot-8b5cf6?style=for-the-badge&logo=githubcopilot&logoColor=white&labelColor=111a35)](.github/rulesets/main.json)
-  <!-- 4 standards -->
-  [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](AGENTS.md)
-  [![Clean room](https://img.shields.io/badge/Clean_room-Policy-06b6d4?style=for-the-badge&labelColor=111a35)](CLEANROOM.md)
-  [![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](CONTRIBUTING.md)
-  <!-- 5 licence -->
-  [![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](LICENSE)
-  <!-- 6 support -->
-  [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
-  [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
-
-  **Clean-room media framework in Rust, written from public specifications.**
-
-  *Planning stage: no framework code exists yet; milestone M0 sets up the
-  workspace and gates, and M1 starts Matroska demuxing with FFV1 decoding.*
-
 </div>
 
-alveus is a planned media framework in Rust: containers, codecs, filters and
-a command-line tool, written clean-room from public specifications
-([CLEANROOM.md](CLEANROOM.md)). **Status: planning.** There is no framework
-code yet. The plan is in [docs/plan/](docs/plan/README.md). Milestone M0 sets
-up the workspace and the gates, and the first media milestone, M1, is Matroska
-demuxing with FFV1 decoding ([milestones](docs/plan/milestones.md)).
-
-*alveus* is a Latin noun meaning a hollow or cavity, and from that a trough,
-the hull of a ship, and the bed or channel of a river — a river-channel sense
-that fits a framework that streams flow through. It derives from Latin
-*alvus*, "belly", and English keeps the word as a rare legal term for a
-river's bed or channel (source:
-[Wiktionary, "alveus"](https://en.wiktionary.org/wiki/alveus)). Pronunciation
-is **AL-weh-us** (with the last vowel as in English *put*; IPA [ˈaɫ.we.ʊs]) in
-Classical Latin and **AL-vee-us** (IPA /ˈæl.vi.əs/) in English. The name is
-always written in lower case ([docs/index.md](docs/index.md)).
-
-**[📖 Documentation](https://vidiko.github.io/alveus/)** · [Documentation source](docs/)
-
----
+**Planning stage.** There are no framework crates or downloads yet.
+[Milestone M0](docs/plan/milestones.md#m0-workspace-gates-and-clean-room-attestation-check) sets up the workspace and checks.
+M1 pairs a Matroska demuxer with an FFV1 decoder. Contributors work from
+public specifications under the [clean-room rules](CLEANROOM.md).
 
 ## 🎯 Why alveus
 
@@ -218,7 +186,32 @@ alveus is licensed under the European Union Public Licence 1.2
 follows the [REUSE](https://reuse.software) specification; `reuse lint`
 checks it.
 
-## Standards & Governance
+## Name
+
+*alveus* is a Latin noun meaning a hollow or cavity, and from that a trough,
+the hull of a ship, and the bed or channel of a river — a river-channel sense
+that fits a framework that streams flow through. It derives from Latin
+*alvus*, "belly", and English keeps the word as a rare legal term for a
+river's bed or channel (source:
+[Wiktionary, "alveus"](https://en.wiktionary.org/wiki/alveus)). Pronunciation
+is **AL-weh-us** (with the last vowel as in English *put*; IPA [ˈaɫ.we.ʊs]) in
+Classical Latin and **AL-vee-us** (IPA /ˈæl.vi.əs/) in English. The name is
+always written in lower case ([docs/index.md](docs/index.md)).
+
+<a id="standards--governance"></a>
+
+## Standards and governance
+
+[![REUSE](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/reuse.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=REUSE)](https://github.com/vidiko/alveus/actions/workflows/reuse.yml)
+[![Docs](https://img.shields.io/github/actions/workflow/status/vidiko/alveus/pages.yml?branch=main&event=push&style=for-the-badge&labelColor=111a35&label=Docs)](https://github.com/vidiko/alveus/actions/workflows/pages.yml)
+[![Security policy](https://img.shields.io/badge/Security-Policy-3b82f6?style=for-the-badge&labelColor=111a35)](SECURITY.md)
+[![CodeRabbit](https://img.shields.io/badge/Reviews-CodeRabbit-8b5cf6?style=for-the-badge&logo=coderabbit&logoColor=white&labelColor=111a35)](https://coderabbit.ai)
+[![Copilot](https://img.shields.io/badge/Reviews-Copilot-8b5cf6?style=for-the-badge&logo=githubcopilot&logoColor=white&labelColor=111a35)](.github/rulesets/main.json)
+[![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](AGENTS.md)
+[![Clean room](https://img.shields.io/badge/Clean_room-Policy-06b6d4?style=for-the-badge&labelColor=111a35)](CLEANROOM.md)
+[![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](CONTRIBUTING.md)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
 
 This repository declares the High-Integrity Systems Standard (HISS-21) in
 [AGENTS.md](AGENTS.md). The `make verify-all` target defined in
