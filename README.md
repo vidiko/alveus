@@ -21,7 +21,7 @@ alveus is a planned Rust framework for reading, decoding and filtering media.
 </div>
 
 **Planning stage.** There are no framework crates or downloads yet.
-[Milestone M0](docs/plan/README.md) sets up the workspace and checks.
+[Milestone M0](docs/plan/milestones.md#m0-workspace-gates-and-clean-room-attestation-check) sets up the workspace and checks.
 M1 pairs a Matroska demuxer with an FFV1 decoder. Contributors work from
 public specifications under the [clean-room rules](CLEANROOM.md).
 
@@ -197,6 +197,8 @@ river's bed or channel (source:
 is **AL-weh-us** (with the last vowel as in English *put*; IPA [ˈaɫ.we.ʊs]) in
 Classical Latin and **AL-vee-us** (IPA /ˈæl.vi.əs/) in English. The name is
 always written in lower case ([docs/index.md](docs/index.md)).
+
+<a id="standards--governance"></a>
 
 ## Standards and governance
 
