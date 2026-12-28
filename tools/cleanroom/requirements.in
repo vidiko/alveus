@@ -6,4 +6,4 @@
 # Change a pin here, then regenerate the lock from this directory with the command
 # recorded in the requirements.txt header. Keep '=' between each option and its argument
 # as docs/requirements.txt does.
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
