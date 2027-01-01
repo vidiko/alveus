@@ -16,7 +16,10 @@ alveus is a planned Rust framework for reading, decoding and filtering media.
 
 <div align="center">
 
-  <img src="docs/assets/alveus-readme-banner.svg" alt="alveus: clean-room media framework in Rust" height="120" />
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/readme-phone.png">
+  <img src="docs/assets/readme.png" width="100%" alt="alveus — clean-room media framework. A sluice divides a stream into three channels.">
+</picture>
 
 </div>
 
